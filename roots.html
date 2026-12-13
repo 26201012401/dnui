@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>走进红树林，请留在栈道上 · 潮汐守望</title>
+  <link rel="icon" href="img/mark.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js" defer></script>
+  
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="img/mark.svg" alt="" width="54" height="48"><span>潮汐守望<small>TIDEWATCH</small></span></a>
+      <nav id="nav" aria-label="主导航">
+          <a href="index.html">首页</a>
+          <a href="topics.html" aria-current="page">海洋专题</a>
+          <a href="atlas.html">生命图鉴</a>
+          <a href="action.html">护海行动</a>
+          <a href="quiz.html">知识挑战</a>
+      </nav>
+      <div class="tools">
+        <button id="sound" aria-label="听海浪" title="听海浪"><i class="icon" aria-hidden="true">&#xe00e;</i></button>
+        <a href="me.html" class="mine" aria-label="我的海洋"><i class="icon" aria-hidden="true">&#xe007;</i><span>我的海洋</span></a>
+        <button id="menu" aria-expanded="false" aria-label="展开导航" aria-controls="nav"><i class="icon" aria-hidden="true">&#xe008;</i></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap inner">
+      <nav class="crumb" aria-label="面包屑"><a href="index.html">首页</a><i class="icon" aria-hidden="true">&#xe003;</i><a href="topics.html">海洋专题</a><i class="icon" aria-hidden="true">&#xe003;</i>行动指南</nav>
+      <div class="reading">
+        <article class="story">
+          <h1>走进红树林，请留在栈道上</h1>
+          <div class="byline">
+            <span>潮汐守望编辑组</span><span>海洋科普</span>
+            <button class="save" data-save="roots" aria-label="收藏" aria-pressed="false"><i class="icon" aria-hidden="true">&#xe005;</i></button>
+            <button id="share"><i class="icon" aria-hidden="true">&#xe010;</i> 复制摘要</button>
+          </div>
+          <p class="lead">退潮后露出水面的根系之间，依旧是一片活跃的栖息地。</p>
+          <img class="roots" src="img/roots.jpg" alt="红树林根系下的小鱼">
+          <h2>根系之间的小世界</h2><p>红树林分布在热带、亚热带潮间带。交错的根系能减缓水流，让泥沙沉降下来。水位升高时，幼鱼和小型动物会在这些天然缝隙里寻找庇护。</p>
+          <h2>在栈道上也能看见潮汐</h2><p>选择两处视野开阔的观察点，比较根上残留的水痕和此刻的水位。用相机变焦寻找泥面上的洞口，从远处等候小动物现身。不要折取枝叶或拨开根系。</p>
+          <section class="tip"><h2>你可以这样做</h2><p>离开前清点随身物品，收走包装和纸巾。向同伴分享观察到的变化，别把生物带回家。</p>
+            <a class="text-link" href="action.html#watch">打开行动清单<i class="icon" aria-hidden="true">&#xe001;</i></a>
+          </section>
+          <p class="source">资料参考　NOAA 国家海洋局《什么是红树林》</p>
+          <a class="text-link" href="topics.html"><i class="icon" aria-hidden="true">&#xe002;</i> 返回海洋专题</a>
+        </article>
+        <aside>
+          <h2 class="wave">延伸阅读</h2>
+          <a href="cleanup.html"><img class="cleanup" src="img/cleanup.jpg" alt=""><strong>第一次净滩，从哪里开始？</strong></a>
+<a href="dolphin.html"><img class="dolphin" src="img/dolphin.jpg" alt=""><strong>海上遇见海豚，怎样看得更好？</strong></a>
+          <a class="btn" href="quiz.html">试试知识挑战<i class="icon" aria-hidden="true">&#xe001;</i></a>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <a class="brand" href="index.html"><img src="img/mark.svg" alt="" width="54" height="48"><span>潮汐守望<small>TIDEWATCH</small></span></a>
+      <p>海洋环境保护公益科普网站<br>图像为 AI 示意图，海浪声为合成音景。</p>
+      <a class="text-link" href="#main">回到顶部 <i class="icon" aria-hidden="true">&#xe012;</i></a>
+    </div>
+  </footer>
+  <dialog id="audio-box" aria-labelledby="audio-title">
+    <button class="close" aria-label="关闭听海窗口"><i class="icon" aria-hidden="true">&#xe009;</i></button>
+    <img src="img/sunset.jpg" alt="夕阳下跃出水面的海豚" loading="lazy">
+    <div class="player">
+      <h2 id="audio-title">岸边听海</h2>
+      <p>海浪拍岸 · 27 秒循环合成音景</p>
+      <audio controls loop preload="none" src="media/shore.mp3">浏览器不支持音频播放。</audio>
+    </div>
+  </dialog>
+  <p id="notice" role="status" hidden></p>
+</body>
+</html>
